@@ -1,8 +1,8 @@
-"""Score both runs against the answer key and compare them side by side.
+"""Score the runs against the answer key and compare them side by side.
 
 Run: uv run python -m benchmark.report
-Reads results_baseline.json + results_guarded.json, prints the table and
-writes benchmark/report.md.
+Reads results_baseline.json + results_guarded.json (+ results_raw.json if it
+exists), prints the table and writes benchmark/report.md.
 """
 
 from __future__ import annotations
@@ -20,9 +20,11 @@ from benchmark.run_utils import load_prompts  # noqa: E402
 from benchmark.scorer import score_run  # noqa: E402
 
 RUNS = {
+    "raw": BENCHMARK_DIR / "results_raw.json",  # optional
     "baseline": BENCHMARK_DIR / "results_baseline.json",
     "guarded": BENCHMARK_DIR / "results_guarded.json",
 }
+OPTIONAL_RUNS = {"raw"}
 REPORT_PATH = BENCHMARK_DIR / "report.md"
 
 METRICS = [
@@ -53,10 +55,21 @@ def _delta(base, guard, higher_is_better: bool) -> str:
     return f"{diff:+g} {'✅' if better else '❌'}"
 
 
+def _effects(scores: dict) -> list[tuple[str, str, str]]:
+    """(label, from run, to run) columns. With raw: prompt effect + guard effect."""
+    if "raw" in scores:
+        return [("Prompt effect", "raw", "baseline"), ("Guard effect", "baseline", "guarded")]
+    return [("Change", "baseline", "guarded")]
+
+
 def build_report(scores: dict[str, dict], metas: dict[str, dict]) -> str:
-    base, guard = scores["baseline"], scores["guarded"]
+    names = [n for n in RUNS if n in scores]  # raw (if present), baseline, guarded
+    effects = _effects(scores)
+    titles = [n.capitalize() for n in names] + [label for label, _, _ in effects]
+    header = ["| " + " | ".join(["Metric", *titles]) + " |", "|" + " --- |" * (len(titles) + 1)]
+
     lines = ["# Benchmark report", ""]
-    for name in RUNS:
+    for name in names:
         m = metas[name]
         lines.append(
             f"- **{name}**: model `{m.get('model')}`, temperature {m.get('temperature')}, "
@@ -65,34 +78,35 @@ def build_report(scores: dict[str, dict], metas: dict[str, dict]) -> str:
             f"{m.get('llm_call_failed', 0)} LLM call failures, "
             f"fallback used: {m.get('fallback_used', 0)})"
         )
-    for name, s in scores.items():
-        o = s["overall"]
+    for name in names:
+        o = scores[name]["overall"]
         lines.append(
             f"- **{name} scored: {o['scored']}/{o['prompts']}** "
             f"({o['llm_call_failed']} failed calls left out of every metric)"
         )
-    lines += ["", "## Overall", "", "| Metric | Baseline | Guarded | Change |", "| --- | --- | --- | --- |"]
+    if "raw" in scores:
+        lines.append("- Prompt effect = baseline - raw (rules prompt); guard effect = guarded - baseline (Guardrails).")
+
+    lines += ["", "## Overall", "", *header]
     for key, label, higher in METRICS:
-        b, g = base["overall"][key], guard["overall"][key]
-        lines.append(f"| {label} | {_fmt(b)} | {_fmt(g)} | {_delta(b, g, higher)} |")
+        vals = [scores[n]["overall"][key] for n in names]
+        deltas = [_delta(scores[a]["overall"][key], scores[b]["overall"][key], higher) for _, a, b in effects]
+        lines.append("| " + " | ".join([label, *map(_fmt, vals), *deltas]) + " |")
 
-    lines += ["", "## Field outcomes", "", "| Outcome | Baseline | Guarded |", "| --- | --- | --- |"]
-    for outcome in base["overall"]["outcomes"]:
-        lines.append(
-            f"| {outcome} | {base['overall']['outcomes'][outcome]} | {guard['overall']['outcomes'][outcome]} |"
-        )
+    lines += ["", "## Field outcomes", "", "| " + " | ".join(["Outcome", *[n.capitalize() for n in names]]) + " |",
+              "|" + " --- |" * (len(names) + 1)]
+    for outcome in scores["baseline"]["overall"]["outcomes"]:
+        counts = [str(scores[n]["overall"]["outcomes"][outcome]) for n in names]
+        lines.append("| " + " | ".join([outcome, *counts]) + " |")
 
-    lines += [
-        "",
-        "## By failure type (exact match %)",
-        "",
-        "| Failure type | Prompts | Baseline | Guarded | Change |",
-        "| --- | --- | --- | --- | --- |",
-    ]
-    for ftype, b_sub in base["by_expected_failure"].items():
-        g_sub = guard["by_expected_failure"].get(ftype, {})
-        b, g = b_sub["exact_match_pct"], g_sub.get("exact_match_pct")
-        lines.append(f"| {ftype} | {b_sub['prompts']} | {_fmt(b)} | {_fmt(g)} | {_delta(b, g, True)} |")
+    lines += ["", "## By failure type (exact match %)", "",
+              "| " + " | ".join(["Failure type", "Prompts", *titles]) + " |", "|" + " --- |" * (len(titles) + 2)]
+    for ftype, b_sub in scores["baseline"]["by_expected_failure"].items():
+        def em(name):
+            return scores[name]["by_expected_failure"].get(ftype, {}).get("exact_match_pct")
+        vals = [_fmt(em(n)) for n in names]
+        deltas = [_delta(em(a), em(b), True) for _, a, b in effects]
+        lines.append("| " + " | ".join([ftype, str(b_sub["prompts"]), *vals, *deltas]) + " |")
     return "\n".join(lines) + "\n"
 
 
@@ -101,6 +115,8 @@ def main() -> str:
     scores, metas = {}, {}
     for name, path in RUNS.items():
         if not path.exists():
+            if name in OPTIONAL_RUNS:
+                continue
             sys.exit(f"{path.name} not found. Run: uv run python -m benchmark.{name}_runner")
         with path.open(encoding="utf-8") as f:
             payload = json.load(f)

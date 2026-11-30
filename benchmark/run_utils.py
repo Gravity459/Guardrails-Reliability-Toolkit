@@ -51,8 +51,11 @@ def load_prompts(path: Path = PROMPTS_PATH) -> list[dict]:
         return json.load(f)
 
 
-def cache_key(prompt: str, temperature: float = TEMPERATURE, salt: str = "") -> str:
-    parts = [SYSTEM_PROMPT, prompt, temperature] + ([salt] if salt else [])
+def cache_key(
+    prompt: str, temperature: float = TEMPERATURE, salt: str = "", system: str | None = None
+) -> str:
+    """`system` is the instruction sent with the prompt (default: the rules prompt)."""
+    parts = [SYSTEM_PROMPT if system is None else system, prompt, temperature] + ([salt] if salt else [])
     payload = json.dumps(parts, ensure_ascii=False)
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
 
@@ -123,6 +126,7 @@ def run_one(
     refresh: bool = False,
     cache_salt: str = "",
     fallback_cache: dict | None = None,
+    system: str | None = None,
 ) -> dict:
     """Run one prompt.
 
@@ -130,7 +134,7 @@ def run_one(
     {"model_used", "fallback_reason"}. Answers are cached in the cache of the
     model that actually answered: `cache` (primary) or `fallback_cache`.
     """
-    key = cache_key(entry["prompt"], salt=cache_salt)
+    key = cache_key(entry["prompt"], salt=cache_salt, system=system)
     hit = None
     if not refresh:
         hit = cache.get(key) or (fallback_cache or {}).get(key)
@@ -177,8 +181,14 @@ def run_benchmark(
     refresh: bool = False,
     cache_dir: Path = CACHE_DIR,
     cache_salt: str = "",
+    system: str | None = None,
 ) -> dict:
-    """Run all prompts, save raw results to `results_path`, return the payload."""
+    """Run all prompts, save raw results to `results_path`, return the payload.
+
+    `system` is the instruction this strategy sends (default: the rules prompt);
+    it is part of the cache key and of meta.system_prompt_sha.
+    """
+    system_text = SYSTEM_PROMPT if system is None else system
     prompts = prompts if prompts is not None else load_prompts()
     cpath = cache_path(strategy, model, cache_dir)
     cache = _read_json(cpath)
@@ -192,7 +202,7 @@ def run_benchmark(
 
     def attempt(i: int, label: str) -> None:
         nonlocal quota_hit
-        result = run_one(prompts[i], call, model, cache, refresh, cache_salt, fallback_cache)
+        result = run_one(prompts[i], call, model, cache, refresh, cache_salt, fallback_cache, system)
         tag = "cache" if result["cached"] else f"{result['latency_ms']:.0f}ms"
         status = "ERROR" if result["error"] else "ok"
         via = f" via {result['model_used']}" if result["fallback_reason"] else ""
@@ -233,7 +243,7 @@ def run_benchmark(
             "strategy": strategy,
             "model": model,
             "temperature": TEMPERATURE,
-            "system_prompt_sha": hashlib.sha256(SYSTEM_PROMPT.encode("utf-8")).hexdigest()[:16],
+            "system_prompt_sha": hashlib.sha256(system_text.encode("utf-8")).hexdigest()[:16],
             "cache_salt": cache_salt or None,
             "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "total": len(results),
