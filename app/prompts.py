@@ -49,3 +49,16 @@ def build_messages(prompt: str) -> list[dict]:
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": prompt},
     ]
+
+
+# Raw run: the bare minimum instruction, no rules. Measures what the rules
+# prompt (baseline) and the guard (guarded) each add on top of the model alone.
+RAW_INSTRUCTION = "Return JSON with model, storage, camera, battery, year."
+
+
+def build_raw_messages(prompt: str) -> list[dict]:
+    """Same shape as build_messages(), so only the instruction differs between runs."""
+    return [
+        {"role": "system", "content": RAW_INSTRUCTION},
+        {"role": "user", "content": prompt},
+    ]

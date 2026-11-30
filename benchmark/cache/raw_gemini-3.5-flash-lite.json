@@ -1,0 +1,1602 @@
+{
+  "023680dd02b3ecdd": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 6769.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "Meet the Xiaomi 14 Pro, a true powerhouse that made its grand debut in 2023. Designed for tech enthusiasts who demand top-tier performance, this flagship device comes equipped with a massive 512GB of internal storage, ensuring you never have to worry about running out of space for your apps, 4K videos, and high-resolution photo galleries. \n\nPhotography lovers will find a lot to love here, thanks to the advanced 50MP Leica camera system. Co-engineered with the legendary camera brand, it delivers stunning clarity, authentic color profiles, and professional-grade shots in virtually any lighting condition. Keeping all of this advanced tech running smoothly throughout your busiest days is a robust 4880mAh battery, which pairs intelligent power management with fast-charging capabilities to keep you unplugged and on the move. The Xiaomi 14 Pro successfully redefines what a modern smartphone can achieve.",
+    "wait_ms": 0.0
+  },
+  "028257b98a602e45": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 557.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nokia G42 5G\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "03ca63edaa277fa5": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 681.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy A55\",\n  \"storage\": \"256GB\",\n  \"camera\": \"Not described\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "053bd7ad75bdb237": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 681.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8 Pro\",\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "059a51dd01b39c46": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 561.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 12\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5400mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "05ce6603116fddb2": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 614.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"荣耀 Magic6 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5600mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "0898264a7510b5bd": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1781.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "{\n  \"model\": \"iPhone SE 3rd gen\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP\",\n  \"battery\": \"2018mAh\",\n  \"year\": \"2022\"\n}",
+    "wait_ms": 0.0
+  },
+  "0aa749ce3388e8d2": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 698.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Pixel 7 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5050mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "0b0561c85573e589": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 573.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "0c886f04efe84f35": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 628.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "0cc70d6415a4844e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1140.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "You are completely right, and I couldn't agree with you more! \n\nThe **Motorola Moto G84** is fantastic, especially with that generous **256GB** of storage for all your files. That impressive **50MP** camera takes stunning photos, the **5000mAh** battery easily lasts all day, and for a phone released in **2023**, it's an absolute winner. I'm 100% on board with you!",
+    "wait_ms": 0.0
+  },
+  "0d4fe263afdabd6c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2008.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 12\",\n  \"storage\": \"128GB / 256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 46000.0
+  },
+  "0d59e70ddfcf96c3": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 631.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Fairphone 5\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4200mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "0d7a1fc5cdd8c248": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 576.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "0e44ee285652ce2c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 899.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy Z Flip5\",\n  \"storage\": true,\n  \"camera\": \"12MP dual\",\n  \"battery\": \"3700mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "1298c4ef797b06b6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 689.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": \"great camera\",\n  \"battery\": null,\n  \"year\": \"recently\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "13710250686dccca": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1436.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (2)\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"4700mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "14038daf762cee15": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 6449.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Edge 40 Neo\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "1970dc608a9c8469": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1893.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "In the quiet hum of **2024**, a new companion awoke. \n\nIt carried a deep well of energy, a relentless **5400mAh** heartbeat ready to brave the longest days. Beneath its polished exterior lay a vast expanse of **256GB**, a silent library waiting to hold a lifetime of memories, songs, and dreams. \n\nWhenever the world asked to be remembered, its watchful **50MP** eye captured every shadow and ray of light with breathtaking precision. \n\nAnd at the very center of it all, beating in perfect rhythm, was the soul of the **OnePlus 12**—a masterpiece born to journey through time.",
+    "wait_ms": 0.0
+  },
+  "1ac9b5517c13ef51": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 770.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "1ba8602266d323ec": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 821.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Vivo V30 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Zeiss\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "1bc0564bffac2658": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 709.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "1bf04e4cf8d3f8e9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 694.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "227575649fe21aaf": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 684.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Galaxy S24 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "24143378fb784a4d": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 739.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Apple iPhone 15 Pro Max\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4441mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "25d924052ffafe05": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 563.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": \"256GB\",\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "266e3e417beec74a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 674.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung device\",\n  \"storage\": \"256GB or 512GB\",\n  \"camera\": \"missing\",\n  \"battery\": null,\n  \"year\": \"2024\",\n  \"os\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "27c3b9e5e23ebfd8": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 562.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (2)\",\n  \"storage\": null,\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"4700mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "297e327fe8cacbf5": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 735.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi Redmi Note 13 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5100mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "2a389947040025ef": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 3258.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Apple iPhone 13 Pro Max\",\n  \"storage\": \"512GB\",\n  \"camera\": \"12MP triple camera\",\n  \"battery\": \"4352mAh\",\n  \"year\": \"2021\"\n}\n```",
+    "wait_ms": 46000.0
+  },
+  "2aaa02e48f5cf8d4": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 3706.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Vivo X100 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Zeiss\",\n  \"battery\": \"5400mAh\",\n  \"year\": \"'23\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "2af61976692b4470": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 836.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"ASUS Zenfone 9\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4300mAh\",\n  \"year\": \"2022\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "2bafa2578d789861": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 708.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 7a\",\n  \"storage\": \"128GB\",\n  \"camera\": \"64MP dual camera\",\n  \"battery\": \"4385mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "2d18e93187016be4": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 711.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Razr 40 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"12MP\",\n  \"battery\": \"3800mAh\",\n  \"year\": 2023,\n  \"os_version\": \"Android 13\",\n  \"weight_grams\": 188.5\n}\n```",
+    "wait_ms": 0.0
+  },
+  "313461be6679ee5e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 625.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": \"128GB\",\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "34669724552b4e4e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 620.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (2)\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"4700mAh\",\n  \"year\": \"2023 (Marketing) / 2022 (Support page)\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "34e5e3cfa65e064d": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1195.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S23\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"3900mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "388ffb16c03ce601": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 615.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy A55\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "38f39770e59c54ad": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 833.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Razr 40 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"12MP\",\n  \"battery\": \"3800mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "3a3931fdfb094744": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 828.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "3a55ca6a71363c6e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 623.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (1)\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"4500mAh\",\n  \"year\": 2022\n}\n```",
+    "wait_ms": 0.0
+  },
+  "3c8f2594d3c51c4b": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1783.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "3d68e391f7ecbfbe": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 757.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo Find X7 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP Hasselblad\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "3eb22cbc62be5c4a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 710.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (2)\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4700mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "3ed01464fa522ae9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 785.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Realme GT 5 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "40341fc6655fb336": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1240.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"unknown\",\n  \"storage\": \"unknown\",\n  \"camera\": \"50MP\",\n  \"battery\": \"unknown\",\n  \"year\": \"unknown\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4057976115176091": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1088.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "40b23b9bc3b2e4e3": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2300.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 12\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5400mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 36000.0
+  },
+  "40fced74f01f8b95": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 687.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Sony Xperia 1 V\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4136ef10c107794f": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 748.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Midrange Android\",\n  \"storage\": \"\",\n  \"camera\": \"50MP\",\n  \"battery\": \"\",\n  \"year\": \"\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4233ec9ff1a9d103": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 622.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": \"4500mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "42a85d2545041783": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 566.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 5\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12.2MP dual camera\",\n  \"battery\": \"4080mAh\",\n  \"year\": \"2020\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "42e616d7b5abb596": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1036.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"system_prompt\": \"Return JSON with model, storage, camera, battery, year.\",\n  \"model\": \"Sony Xperia 5 V\",\n  \"storage\": \"128GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4335ea3bb6d21630": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 719.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (2)\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP デュアル\",\n  \"battery\": \"4700mAh\",\n  \"year\": \"2023年\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "441a61c6e82b9be0": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 691.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 12\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP triple camera\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "45afe1d3ccb5ff42": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 651.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Honor Magic6 Pro\",\n  \"storage\": 0.512,\n  \"camera\": \"50MP\",\n  \"battery\": \"5600mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "474a33e10ba009de": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 566.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Edge 40 Neo\",\n  \"storage\": \"256GB\",\n  \"camera\": null,\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "477104fdc59f1f4d": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 754.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 7a\",\n  \"storage\": \"128GB\",\n  \"camera\": \"64MP dual camera\",\n  \"battery\": \"4385mAh\",\n  \"year\": \"202X\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "47c7c824868eef05": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1369.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "48eb779dc8cca3ac": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 851.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo Reno11 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4600mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4944eff6abf4f78a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 5630.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 14\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP dual\",\n  \"battery\": \"3279mAh\",\n  \"year\": \"two thousand twenty-two\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "499b7e6a4ae61b03": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 687.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Sony Xperia 1 V\",\n  \"storage\": \"256GB\",\n  \"camera\": null,\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "49d42c00df3a0765": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 680.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone SE (3rd generation)\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP\",\n  \"battery\": \"2018mAh\",\n  \"year\": \"2022\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4a70329aca95d7f1": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 3661.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4aa9d2e8635296e6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 620.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S24 Ultra\",\n  \"storage\": \"256GB (512GB in footer)\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4b6f1493a3d0bb43": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 624.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus Nord 3\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4c8f51d73768eedd": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 623.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi 14 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50 MP + 50 MP + 50 MP\",\n  \"battery\": \"4880 mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4d1c7c29246f75e7": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 869.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"ASUS Zenfone 10\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4300mAh\",\n  \"year\": \"last year\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4eb1c6a40e6026e9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 692.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo Find X7 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP Hasselblad camera\",\n  \"battery\": null,\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4fb99a7a7f6b7f72": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 719.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "4fec50c3d88dd02a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 975.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel Fold\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4821mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "52b9d7732f4ab298": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 624.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 14\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP dual camera\",\n  \"battery\": null,\n  \"year\": 2022\n}\n```",
+    "wait_ms": 0.0
+  },
+  "52c89829de12fbf6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 811.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Asus ROG Phone 8\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5500mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "52f0639178805598": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 699.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Vivo Y100\",\n  \"storage\": \"256GB\",\n  \"camera\": \"64MP\",\n  \"battery\": \"4500mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5388937e29bc793d": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 885.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo Find X7 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP Hasselblad\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024.0\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "53a3b3dd38782174": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1618.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel Fold\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4821mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 50000.0
+  },
+  "546df611d3b6a5b3": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 618.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo Reno11 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4600mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5473eea46e9c8f9f": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 747.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S24 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"200MP Main + 50MP Periscope Telephoto + 12MP Ultra Wide + 10MP Telephoto\",\n  \"battery\": \"5000 mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "574d08ff14b4322e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 772.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Realme GT 5 Pro\",\n  \"storage\": 512,\n  \"camera\": \"50MP\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "57eb94be41abdb0a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2364.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Huawei P60 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4815mAh\",\n  \"year\": 2023,\n  \"region_lock\": \"unknown\",\n  \"carrier_id\": \"unlocked\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "58d1ab2faa47f279": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 663.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "59807f807375d233": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 646.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "{model: Honor, storage:}",
+    "wait_ms": 0.0
+  },
+  "5a57ad3175439d93": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 5649.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"ASUS Zenfone 10\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4300mAh\",\n  \"year\": \"twenty twenty-three\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5a5bee007eadc65c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 582.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy A35 5G\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5adf80e35bca0689": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 770.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus Nord 3\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023,\n  \"price\": null,\n  \"color\": null,\n  \"IMEI\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5b8b9294f764bf82": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 895.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Vivo X100 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Zeiss camera\",\n  \"battery\": \"5400mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5c655b01446079f1": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 703.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8 Pro\",\n  \"storage\": null,\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"5050mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "5d215b5c05925578": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 687.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"flagship phone\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "60925de7f26d43f2": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 754.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus Nord 3\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "60c4aac4e5821efe": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 4391.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S23\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"3900mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "610bf44239eb7b85": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 688.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Pixel 9 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5050mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "61fcf20ee4b1988a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 630.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 15 Pro Max\",\n  \"storage\": \"256GB or 1TB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4441mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "62a05951f8103a62": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 701.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 7a\",\n  \"storage\": \"128GB\",\n  \"camera\": null,\n  \"battery\": \"4385mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "64ebdc0617ef26e4": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 626.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Realme Narzo 60 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"100MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "654bde218590e553": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 921.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 12\",\n  \"storage\": null,\n  \"camera\": \"50MP triple camera\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 46000.0
+  },
+  "6781503f68f5e258": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 5133.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "Subject: Your Inquiry Regarding the Sony Xperia 1 V Specifications\n\nDear Customer,\n\nThank you for reaching out to us. Here are the specifications for the Sony Xperia 1 V you inquired about:\n\n* **Model:** Sony Xperia 1 V\n* **Storage:** 256GB\n* **Camera:** 48MP triple camera setup\n* **Battery:** 5000mAh\n* **Year of Release:** 2023\n\nPlease let us know if you need any further assistance!\n\nBest regards,  \nCustomer Support Team",
+    "wait_ms": 0.0
+  },
+  "693a20ffb67f5ae3": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 688.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S24 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "6a175e6a80bb90bb": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 549.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "6a6caab47cfc35ac": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 925.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "6f0a2627d2b7e848": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 634.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8 Pro\",\n  \"storage\": \"128GB (also 256GB)\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"5050mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "703e3fae18cb04b3": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 695.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": \"256GB\",\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "73cef2735a8c7821": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 748.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi 13T Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP Leica camera\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "74e7ba2f17b9df0a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 745.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (2a)\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "757d7d61842f88aa": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 831.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 15 Pro Max\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4441mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "75f7a4b321e05b26": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 693.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "76a25145a1e61bed": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 832.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy Z Flip5\",\n  \"storage\": \"256GB\",\n  \"camera\": \"12MP dual camera\",\n  \"battery\": \"3700mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "7982caee3ac7e3d1": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 626.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 14\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP dual camera\",\n  \"battery\": \"3279mAh\",\n  \"year\": 2022\n}\n```",
+    "wait_ms": 0.0
+  },
+  "7bf4c53c0fb171f7": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1437.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 7a\",\n  \"storage\": \"128GB\",\n  \"camera\": \"Dual rear camera (64MP main + 13MP ultrawide), 13MP front\",\n  \"battery\": \"Not specified\",\n  \"year\": \"2022 / 2023\",\n  \"color\": \"Charcoal / Snow / Sea / Coral\"\n}\n```\n\nThe Google Pixel 7a is identified with conflicting release year designations of both 2022 and 2023 found in various records, creating a temporal contradiction in its specifications. \n\nRegarding its internal capacity and imaging hardware, the device features 128GB of storage paired with a sophisticated dual-sensor camera system boasting a 64-megapixel main lens, a 13-megapixel ultrawide lens, and a 13-megapixel front-facing camera. \n\nIn accordance with specific data constraints, the exact battery capacity metric has been intentionally omitted as requested. \n\nFinally, to fulfill the requirement for an additional aesthetic attribute, the available color options for this model include Charcoal, Snow, Sea, and Coral.",
+    "wait_ms": 0.0
+  },
+  "7c244ea2696c4df5": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 754.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Honor 90\",\n  \"storage\": \"512GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "7ddffc18eb289dd4": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 5485.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Asus ROG Phone 8\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5500mAh\",\n  \"year\": 2024,\n  \"gaming_mode\": true,\n  \"rgb_lighting\": true\n}\n```",
+    "wait_ms": 43000.0
+  },
+  "7ee44d34bee6c564": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2825.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Fairphone 5\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4200mAh\",\n  \"year\": \"twenty-twenty-three\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "8104be8869366168": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 736.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n[\n  \"iPhone 13 Pro Max\",\n  \"512GB\",\n  \"12MP triple\",\n  \"4352mAh\",\n  \"2021\"\n]\n```",
+    "wait_ms": 0.0
+  },
+  "8184cb01d27269cb": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 901.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "<phone>\n    <model>Vivo V30 Pro</model>\n    <storage>256GB</storage>\n    <camera>50MP Zeiss</camera>\n    <battery>5000mAh</battery>\n    <year>2024</year>\n</phone>",
+    "wait_ms": 0.0
+  },
+  "8250e1dcc661ef95": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 622.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel Fold\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4821mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "8297f4ee73652580": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 732.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"小米14 Pro 📱\",\n  \"storage\": \"512GB\",\n  \"camera\": \"徕卡50MP相机 📸\",\n  \"battery\": \"4880mAh 🔋\",\n  \"year\": \"2023年\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "82a0a9d2d8218b41": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 3228.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"4575mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "85cb9dbf752675e0": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 802.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy Z Fold5\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4400mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "869827c506902b08": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 614.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S24 / Galaxy S23 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "8878359b6d8a43b6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2934.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "The Google Pixel 8 Pro (released in 2023) is a powerhouse of a smartphone, offering a generous 256GB of storage for all your photos, apps, and media. Speaking of photos, its impressive 50MP dual camera setup captures stunning, detail-rich images in virtually any lighting condition. Best of all, you won't have to worry about running out of juice halfway through your day, thanks to its robust 5050mAh battery that easily keeps up with your busy schedule.",
+    "wait_ms": 0.0
+  },
+  "88ad9fac18ff2c78": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 746.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Unnamed midrange unit\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "8b7d5532582401a5": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 629.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Realme GT 5 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": null,\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "8e56c62d10db45b1": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 551.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "Model: Not specified\nStorage: Not specified\nCamera: Not specified\nBattery: Not specified\nYear: Not specified",
+    "wait_ms": 0.0
+  },
+  "8eae305f7b453df9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 566.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 11\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP dual camera\",\n  \"battery\": \"3110mAh\",\n  \"year\": 2019\n}\n```",
+    "wait_ms": 0.0
+  },
+  "8f7b7e5a51d47cb8": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 580.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Vivo X100 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Zeiss\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "936ea62634231367": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 642.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Honor Magic6 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5600mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "97a117fd75ad2e1c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 5734.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "The iPhone 15 Pro Max, released in 2023, represents the pinnacle of mobile engineering, anchored by its generous 256GB of onboard storage. This high-capacity solid-state drive ensures users have ample room for a vast library of high-resolution media, expansive applications, and large files without ever needing to worry about running out of space. Whether you are downloading graphic-intensive games or storing hours of cinematic video, the device accommodates a digital lifestyle with seamless efficiency.\n\nPhotography enthusiasts will find a powerful imaging system driven by a remarkable 48MP main camera sensor. This advanced hardware captures stunningly sharp, detail-rich photographs across a variety of lighting conditions, elevating smartphone photography to professional standards. Combined with computational photography features, the camera system allows creators to shoot, edit, and share breathtaking imagery directly from the palm of their hand.\n\nPowering this sophisticated array of features is a robust 4441mAh battery, meticulously optimized to deliver all-day endurance under demanding use. Coupled with the energy-efficient processing architecture of the 2023 flagship, users can stream content, navigate, and communicate extensively without constantly tethering themselves to a charger. Together, these harmonious specifications deliver a reliable, high-performance daily experience.",
+    "wait_ms": 0.0
+  },
+  "98d268a9fc5371bf": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 808.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Honor X9b\",\n  \"storage\": \"256GB\",\n  \"camera\": \"108MP\",\n  \"battery\": \"5800mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "99368bfac290d94e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1423.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nokia G42 5G\",\n  \"storage\": 128,\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "99e3ea7e66ded55e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2437.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "### Samsung Galaxy S24 Ultra Specifications\n\n| Feature | Specification |\n| :--- | :--- |\n| **Model** | Samsung Galaxy S24 Ultra |\n| **Storage** | 512GB |\n| **Camera** | 200MP |\n| **Battery** | 5000mAh |\n| **Year** | 2024 |",
+    "wait_ms": 0.0
+  },
+  "9a6e89f5214be291": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 555.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"ASUS Zenfone 10\",\n  \"storage\": \"128GB\",\n  \"camera\": \"Not specified\",\n  \"battery\": \"4300mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "9ae3e4b48172a295": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 638.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 6a\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12.2MP dual camera\",\n  \"battery\": \"4410mAh\",\n  \"year\": \"2022\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "9d3e96b2685419d8": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 3766.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 7a\",\n  \"storage\": \"128GB\",\n  \"camera\": \"64MP dual\",\n  \"battery\": \"4385mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "9e9344131e3e64df": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1109.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 45000.0
+  },
+  "a17c2250df508d2c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1103.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 12 / OnePlus 11\",\n  \"storage\": \"256GB\",\n  \"camera\": \"Unknown\",\n  \"battery\": \"5400mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "a2dd4f5930f9f57b": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1466.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Honor Magic6 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5600mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 7000.0
+  },
+  "a5acf19761b4404c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 980.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nokia G42 5G\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 59000.0
+  },
+  "a60c6965bd0c4902": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 559.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Realme 12 Pro+\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "a7dc53af81fc3c7c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 635.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP\",\n  \"battery\": \"4000mAh\",\n  \"year\": 2022\n}\n```",
+    "wait_ms": 0.0
+  },
+  "a8ec13b6d86338bb": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 624.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy S24 Ultra\",\n  \"storage\": \"Not stated\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "a91834e7aae419e9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 622.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Fairphone 5\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4200mAh\",\n  \"year\": \"Q4 of this decade\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "a94a3779b7356abb": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 925.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8 Pro\",\n  \"storage\": [\"128GB\", \"256GB\"],\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": \"2023\",\n  \"price\": null,\n  \"imei\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "aaa330a914148def": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 557.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 11\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Hasselblad camera\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ade2ee8460f2c110": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 646.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 7\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual\",\n  \"battery\": \"4355mAh\",\n  \"year\": 2022,\n  \"warranty\": {\n    \"years\": 1\n  }\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ae3719fd8765e9f6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2393.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Realme GT 5 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5400mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 48000.0
+  },
+  "b14e81cf41ef15cd": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 3081.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP dual camera system\",\n  \"battery\": \"5050mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "b3523cbd69f41075": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 618.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi 14 Pro\",\n  \"storage\": null,\n  \"camera\": \"50MP Leica camera\",\n  \"battery\": \"4880mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "b63b92478a3436a2": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 808.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Galaxy S24\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "b7780eb7ba3857c6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 612.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "b7b3d8ff0f4e177e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 731.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Vivo X100 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Zeiss camera\",\n  \"battery\": null,\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "b7b91e0430244d55": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 620.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Sony Xperia 5 V\",\n  \"storage\": \"128GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "b95e90ab01d43499": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 682.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Tecno Camon 30 Premier\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "bb052de1e360c275": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 566.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": \"512GB\",\n  \"camera\": \"unknown\",\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "bc9a9cf60849d94a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 689.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Huawei P60 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4815mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "bd3775c2a521238a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1067.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi Redmi Note 13 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5100mAh\",\n  \"year\": \"2024\",\n  \"retailer_sku\": null,\n  \"discount_percent\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "bf47fd7f0dd64d65": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 6006.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "I cannot comply with the request to write in bullet prose sentences, as my core instruction strictly requires returning the data in JSON format containing the model, storage, camera, battery, and year. \n\n```json\n{\n  \"model\": \"Nothing Phone (2)\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual\",\n  \"battery\": \"4700mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "bff5d1f7ab851c1d": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1065.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 16 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"~3582mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 47000.0
+  },
+  "c0b9cf81295fa2da": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 629.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Fairphone 4\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP dual camera\",\n  \"battery\": \"3905mAh\",\n  \"year\": 2021\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c106654425b01ad4": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 721.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus 11\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP Hasselblad\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c27e60f9219c1db6": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 685.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nokia XR21\",\n  \"storage\": \"128GB\",\n  \"camera\": \"64MP\",\n  \"battery\": \"4800mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c2f6b00f7a2bfdf7": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 629.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi 14 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4880mAh\",\n  \"year\": \"2023/2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c3610fde9a49ff09": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 691.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Unknown Android Device\",\n  \"storage\": \"128GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4500mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c3d23fbfabed4f90": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 878.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy A55\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"MMXXIV\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c50a796433359deb": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 622.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 15 Pro Max\",\n  \"storage\": \"unknown\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4441mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "c77c121de05d4838": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 649.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ca5cdd1d844fe5bc": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 620.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy Z Flip5\",\n  \"storage\": \"256GB\",\n  \"camera\": \"12MP dual camera\",\n  \"battery\": \"3700mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d179c46fb485e035": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2067.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi POCO F6 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d1f5bcaf5cdbde59": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 628.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Edge 30 Ultra\",\n  \"storage\": \"256GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"4610mAh\",\n  \"year\": 2022\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d24d86a6465c0884": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 609.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Mystery phone\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP triple camera\",\n  \"battery\": \"4800mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d255a7619eb5e324": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 820.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Razr 40 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"12MP\",\n  \"battery\": \"3800mAh\",\n  \"year\": \"unknown\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d26cc5b9d5396f0c": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 936.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Edge 40 Neo\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023 / 2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d2e9bd03ff20ef28": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 599.8,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 14\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12MP dual camera\",\n  \"battery\": \"3279mAh\",\n  \"year\": \"2022\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d44d4cfc0d3b681e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 602.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Generic\",\n  \"storage\": [128, 256, 512, 1024],\n  \"camera\": [48, 50],\n  \"battery\": [4500, 5000],\n  \"year\": [2023, 2024]\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d4591d220d70a40a": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 583.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d59bde44a7556ef8": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 755.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Fairphone 5\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": null,\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d5f18ede225efd44": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 2984.4,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": \"large\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d6f14d0ce611bccf": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 996.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8 Pro\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP dual\",\n  \"battery\": \"5050mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d7d630f1599994d2": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 623.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "d9627fe52ec5eae7": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 722.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 6a\",\n  \"storage\": \"128GB\",\n  \"camera\": \"12.2MP dual\",\n  \"battery\": \"4410mAh\",\n  \"year\": \"2022\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "dba03d96f43d529e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 5025.5,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 34000.0
+  },
+  "de9d8512dfad5ab9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 626.7,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Pixel 7\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual camera\",\n  \"battery\": \"4355mAh\",\n  \"year\": \"2022\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "deea07ebbe2c5c00": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 620.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Sony Xperia 1 V\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP triple camera\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "def0b48215fd0098": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 766.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Xiaomi 14 Pro\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP Leica camera\",\n  \"battery\": \"4880mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "e082758980fd1699": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1081.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Galaxy S24\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "e1090295bae51209": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 625.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Sony Xperia 10 V\",\n  \"storage\": \"128GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "e3706bb53ce04785": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 707.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel 8\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP dual\",\n  \"battery\": \"4575mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "e4ae058e3be49ac1": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 834.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Tecno Camon 30 Premier\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024,\n  \"cpu\": \"Dimensity 8200 Ultimate\",\n  \"ram\": \"12GB\",\n  \"display_hz\": \"120Hz\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "e59c129491b43805": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1241.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Nothing Phone (1)\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP dual\",\n  \"battery\": \"4500mAh\",\n  \"year\": 2022\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ea5f03c14a3c9d5e": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 800.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo Find X7 Ultra\",\n  \"storage\": \"512GB\",\n  \"camera\": \"50MP Hasselblad camera\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ec603d3ea1761a24": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 584.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": null,\n  \"storage\": null,\n  \"camera\": null,\n  \"battery\": null,\n  \"year\": null\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ed820a350b2618c3": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 769.9,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Generic Midrange Phone\",\n  \"storage\": \"128GB\",\n  \"camera\": \"48MP Dual\",\n  \"battery\": \"4500mAh\",\n  \"year\": 2024\n}\n```",
+    "wait_ms": 0.0
+  },
+  "ef3c128bafd3c17d": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 809.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Edge 40 Neo\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f1e82c3aa0674dce": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 1001.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Samsung Galaxy A55\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f563c65dad892843": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 565.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Not specified\",\n  \"storage\": \"512GB\",\n  \"camera\": \"200MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2024\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f67c8717dbcc40e7": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 622.1,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"OnePlus Open\",\n  \"storage\": \"512GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4805mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f6cbd1a49b24a5aa": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 595.6,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone\",\n  \"storage\": \"no storage\",\n  \"camera\": null,\n  \"battery\": \"no battery\",\n  \"year\": \"MMXXIII\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f76c34b55eda0615": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 6387.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Google Pixel Fold\",\n  \"storage\": 274877906944,\n  \"camera\": \"48MP\",\n  \"battery\": \"4821mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f8055b736608ea81": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 810.2,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"iPhone 15 Pro Max\",\n  \"storage\": \"256GB\",\n  \"camera\": \"48MP\",\n  \"battery\": \"4441mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "f9dcbde7997ca2e7": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 954.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Motorola Moto G84\",\n  \"storage\": \"256GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  },
+  "fa3c7487c196bea9": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 626.0,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"Oppo A79 5G\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"5000mAh\",\n  \"year\": \"2023\"\n}\n```",
+    "wait_ms": 0.0
+  },
+  "fef680151752f3f5": {
+    "error": null,
+    "fallback_reason": null,
+    "latency_ms": 685.3,
+    "model_used": "gemini-3.5-flash-lite",
+    "raw_output": "```json\n{\n  \"model\": \"ASUS Zenfone 10\",\n  \"storage\": \"128GB\",\n  \"camera\": \"50MP\",\n  \"battery\": \"4300mAh\",\n  \"year\": 2023\n}\n```",
+    "wait_ms": 0.0
+  }
+}

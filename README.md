@@ -54,12 +54,16 @@ Add a dependency with `uv add <package>` (or `uv add --dev <package>` for dev to
 Both runs use the same system prompt (`app/prompts.py`) and temperature 0.
 
 ```bash
-uv run python -m benchmark.baseline_runner   # plain Gemini -> results_baseline.json
-uv run python -m benchmark.guarded_runner    # Gemini + Guardrails -> results_guarded.json
-uv run python -m benchmark.report            # score both, write benchmark/report.md
+uv run python -m benchmark.raw_runner        # one-line JSON instruction only -> results_raw.json (optional)
+uv run python -m benchmark.baseline_runner   # rules prompt, no guard -> results_baseline.json
+uv run python -m benchmark.guarded_runner    # rules prompt + Guardrails -> results_guarded.json
+uv run python -m benchmark.report            # score all, write benchmark/report.md
 ```
 
 - Runners only save raw outputs; `benchmark/scorer.py` grades them.
+- Raw run: just "Return JSON with model, storage, camera, battery, year." (no rules, no guard).
+  When `results_raw.json` exists the report adds a Raw column, a "prompt effect" (raw → baseline)
+  and a "guard effect" (baseline → guarded). Raw has its own cache (`raw_<model>.json`).
 - Scoring: model and camera must match the answer **exactly** (case-sensitive);
   storage/battery spacing and case are normalised ("256 GB" = "256GB"); year is an integer.
 - Responses are cached in `benchmark/cache/`, so reruns don't call Gemini.
