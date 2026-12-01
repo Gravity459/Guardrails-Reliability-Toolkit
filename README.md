@@ -43,10 +43,24 @@ This project uses [uv](https://docs.astral.sh/uv/). Dependencies live in `pyproj
 
 ```bash
 uv sync                              # create .venv and install everything (incl. pytest)
-uv run uvicorn app.main:app --reload # run the API
+uv run uvicorn app.main:app --reload # run the dashboard
 ```
 
 Add a dependency with `uv add <package>` (or `uv add --dev <package>` for dev tools).
+
+## Dashboard
+
+```bash
+uv run uvicorn app.main:app
+```
+
+Then open http://127.0.0.1:8000/. The page replays the saved `benchmark/results_*.json`
+files (scored with `benchmark/scorer.py`, same numbers as `report.md`), so it makes
+**0 Gemini calls**. Visitors pick a category or press Random; there is no free-text input.
+
+- `GET /api/summary`, `GET /api/categories`, `GET /api/sample?category=<id>&exclude=<id>`: read-only.
+- `POST /extract {"prompt_id": "..."}`: a live baseline call for a fixed prompt. It only
+  exists with `LIVE_MODE=1` and is capped at 50 calls per day for the whole server.
 
 ## Benchmark
 

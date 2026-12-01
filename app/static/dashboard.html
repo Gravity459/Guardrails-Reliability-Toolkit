@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guardrails Dashboard Neon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an engineering results page shown to hiring managers
+   IDEA a performance board: three runs (raw, baseline, guarded) and how each performs
+   PICTURE three small-multiple charts: exact match, hallucination, p95 latency
+   COLOUR Midnight Neon: ink-navy ground in both themes, cyan figures and Baseline, lime Guarded and button, hot pink for trouble
+   TYPE Inter Tight 700 + Inter, JetBrains Mono for JSON
+   LAYOUT laptop: finding + figures in band, 3 charts in a row; then table + try-it side by side. Phone: everything stacks */
+:root{color-scheme:dark;
+--bg:#0b0f1a;--ink:#e8ecff;--mute:#8b93b5;
+--rule:#1f2640;--panel:#111729;
+--band:#22d3ee;--bandInk:#ffffff;--lime:#22d3ee;--coral:#ff4d8d;--bandBad:#ff4d8d;
+--good:#a3e635;
+--raw:#3a4263;--base:#22d3ee;--guard:#a3e635}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:radial-gradient(120% 140% at 85% 0%,#2a1460 0%,#121a3d 45%,#0b0f1a 100%);border-bottom:1px solid #1f2640;color:var(--bandInk);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+.mock{display:inline-block;background:#a3e635;color:#0b0f1a;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:14px}
+h1{font:700 clamp(30px,4.2vw,48px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 10px;max-width:22ch}
+.sub{color:#b8c0e0;margin:0;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;margin-top:28px;border-top:1px solid #2a3360}
+.fg{padding:14px 16px 4px 0}
+.fg b{display:block;font:700 clamp(28px,3.4vw,40px)/1.1 "Inter Tight",sans-serif;color:var(--lime);white-space:nowrap}
+.fg b.bad{color:var(--bandBad)}
+.fg span{font-size:14px;color:#b8c0e0}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--mute);margin:0 0 14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+h2{font:700 24px/1.15 "Inter Tight",sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.lede{color:var(--mute);margin:0 0 18px;font-size:15px}
+.charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ch{border:1px solid var(--rule);border-radius:10px;padding:14px 14px 8px;background:var(--bg)}
+.ch h3{margin:0;font-size:15px;font-weight:600}
+.ch p{margin:0 0 8px;font-size:13px;color:var(--mute)}
+.cv{position:relative;height:220px}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+thead th{font-weight:600;color:var(--mute);font-size:13px}
+td.num{font-variant-numeric:tabular-nums}
+td.hi{font-weight:600;color:var(--good)}td.lo{color:var(--coral);font-weight:600}
+.tag{font-size:12px;color:var(--coral);font-weight:600;margin-left:4px}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+textarea{width:100%;min-height:96px;font:16px/1.45 Inter,sans-serif;padding:10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:12px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--bg);color:var(--ink);font:500 14px Inter;padding:0 14px;height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#22d3ee;color:#0b0f1a}
+.go{border:0;background:#a3e635;color:#0b0f1a;box-shadow:0 0 18px rgba(163,230,53,.35);font:600 15px Inter;height:40px;padding:0 18px;border-radius:8px;cursor:pointer}
+.go:hover{filter:brightness(1.15)}.go:disabled{opacity:.5;cursor:default}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.presets button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:13px Inter;padding:5px 10px;border-radius:999px;cursor:pointer}
+.out{margin-top:16px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
+.f{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:8px 10px}
+.f small{display:block;font-size:12px;color:var(--mute)}
+.f code{font:500 15px "JetBrains Mono",monospace;overflow-wrap:anywhere}
+.f code.null{color:var(--mute);font-style:italic}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);margin-top:10px}
+.meta b{color:var(--ink);font-family:"JetBrains Mono",monospace;font-weight:500}
+.err{background:color-mix(in srgb,var(--coral) 14%,var(--bg));border:1px solid var(--coral);border-radius:8px;padding:10px;font-size:14px}
+.limit{font-size:13px;color:var(--mute)}
+.arena{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:clamp(16px,2.4vw,26px)}
+.ahead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}
+.streak{font:600 15px Inter;color:#0b0f1a;background:#22d3ee;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter;height:38px;padding:0 14px;border-radius:999px;cursor:pointer}
+.chips button:hover{border-color:#22d3ee}
+.chips button[aria-pressed=true]{background:#22d3ee;color:#0b0f1a;border-color:#22d3ee}
+.chips .rnd{background:#a3e635;color:#0b0f1a;border-color:#a3e635;font-weight:600;box-shadow:0 0 18px rgba(163,230,53,.35)}
+.pcard{margin-top:16px;background:var(--bg);border:1px solid var(--rule);border-left:3px solid #22d3ee;border-radius:10px;padding:16px 18px}
+.pcard .src{font:500 clamp(17px,1.8vw,21px)/1.45 "JetBrains Mono",monospace;overflow-wrap:anywhere;margin:6px 0 10px}
+.pcard .tags{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mute)}
+.trap{color:#ff4d8d;border:1px solid #ff4d8d;border-radius:999px;padding:1px 9px;font-weight:600}
+.guess{margin-top:16px}
+.guess p{margin:0 0 8px;font-weight:600}
+.gb{display:flex;flex-wrap:wrap;gap:8px}
+.gb button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:600 15px Inter;height:44px;min-width:110px;padding:0 16px;border-radius:10px;cursor:pointer}
+.gb button:hover:not(:disabled){border-color:#a3e635}
+.gb button.pick.ok{background:#a3e635;color:#0b0f1a;border-color:#a3e635}
+.gb button.pick.no{background:#ff4d8d;color:#0b0f1a;border-color:#ff4d8d}
+.gb button:disabled{cursor:default}
+.guess .verdict{margin:16px 0 0;font-size:15px;min-height:1.5em}
+.reveal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.rc{background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:12px}
+.rc h3{margin:0 0 8px;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.rc h3 small{font-weight:500;color:var(--mute);font-size:12px}
+.rc.key{border-style:dashed}
+.fr{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0;border-top:1px solid var(--rule);font-size:13px}
+.fr span{color:var(--mute)}
+.fr code{font:500 14px "JetBrains Mono",monospace;text-align:right;overflow-wrap:anywhere}
+.fr.ok code{color:#a3e635}.fr.bad code{color:#ff4d8d}.fr.nul code{color:var(--mute);font-style:italic}
+.badge{font:600 11px Inter;color:#0b0f1a;background:#ff4d8d;border-radius:4px;padding:1px 5px;margin-left:6px;font-style:normal}
+.rmeta{margin-top:8px;font-size:12px;color:var(--mute);display:grid;gap:2px}
+.rmeta b{color:var(--ink);font:500 12px "JetBrains Mono",monospace}
+.hidden-rev{opacity:.35;filter:blur(3px);pointer-events:none}
+.zero{color:#a3e635;font-weight:600}
+/* MOTION: short ease-out transitions so clicks and content swaps never cut hard; all off under prefers-reduced-motion */
+.seg button,.presets button,.chips button,.gb button{transition:background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,opacity .18s ease,transform .12s ease}
+.chips button:hover,.gb button:hover:not(:disabled){transform:translateY(-1px)}
+.chips button:active,.gb button:active:not(:disabled),.seg button:active,.presets button:active{transform:scale(.97)}
+.chips .rnd:hover{box-shadow:0 0 26px rgba(163,230,53,.5)}
+button:focus-visible{outline:2px solid #22d3ee;outline-offset:2px}
+.gb button:disabled:not(.pick){opacity:.55}
+.gb button.pick{animation:pop .32s ease-out}
+.pcard,.guess,.reveal{transition:opacity .2s ease,transform .2s ease,filter .35s ease}
+.pcard.out,.guess.out,.reveal.out{opacity:0;transform:translateY(6px)}
+.reveal:not(.hidden-rev) .rc{animation:rise .3s ease-out both}
+.reveal:not(.hidden-rev) .rc:nth-child(2){animation-delay:.06s}.reveal:not(.hidden-rev) .rc:nth-child(3){animation-delay:.12s}.reveal:not(.hidden-rev) .rc:nth-child(4){animation-delay:.18s}
+.guess .verdict.show{animation:rise .25s ease-out}
+.streak.up{animation:pulse .45s ease-out}.streak.reset{animation:dip .4s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pop{45%{transform:scale(1.06)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,211,238,.6)}40%{transform:scale(1.08)}100%{transform:scale(1);box-shadow:0 0 0 12px rgba(34,211,238,0)}}
+@keyframes dip{40%{transform:scale(.94);opacity:.7}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:900px){.reveal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.reveal{grid-template-columns:minmax(0,1fr)}}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
+@media(max-width:900px){.charts{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 4px}}
+</style>
+</head>
+<body>
+
+<header class="band top"><div class="wrap">
+  <h1>The rules prompt did the work. The guard added nothing.</h1>
+  <p class="sub">200 phone-listing prompts, Gemini 3.5 Flash-Lite, temperature 0. Each run extracts model, storage, camera, battery and year.</p>
+  <div class="figs">
+    <div class="fg"><b id="k1">–</b><span id="k1s">exact match from the prompt</span></div>
+    <div class="fg"><b id="k2">–</b><span id="k2s">exact match from the guard</span></div>
+    <div class="fg"><b id="k3">–</b><span>hallucination, baseline → guarded</span></div>
+    <div class="fg"><b id="k4">–</b><span id="k4s">p95 latency cost of the guard</span></div>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Three runs, three numbers that matter</h2>
+  <p class="lede">Raw has no rules prompt and no guard. Baseline adds the rules prompt. Guarded adds Guardrails validators with reasks.</p>
+  <div class="legend"><span><i style="background:var(--raw)"></i>Raw</span><span><i style="background:var(--base)"></i>Baseline</span><span><i style="background:var(--guard)"></i>Guarded</span></div>
+  <div class="charts">
+    <div class="ch"><h3>Exact match</h3><p>All 5 fields right. Higher is better.</p><div class="cv"><canvas id="c1"></canvas></div></div>
+    <div class="ch"><h3>Hallucination rate</h3><p>Value filled in when the answer is null. Lower is better.</p><div class="cv"><canvas id="c2"></canvas></div></div>
+    <div class="ch"><h3>p95 latency</h3><p>Slowest 5% of calls, in ms, retries included. Lower is better.</p><div class="cv"><canvas id="c3"></canvas></div></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="arena">
+    <div class="ahead">
+      <div><h2>Replay Arena</h2><p class="lede" style="margin:0">Pick a trap. Guess which run falls for it. Then see all three answers.</p></div>
+      <div class="streak" id="streak"></div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="pcard" id="pcard"></div>
+    <div class="guess" id="guess"></div>
+    <div class="reveal" id="reveal"></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+  <div>
+    <h2>Where each run fails</h2>
+    <p class="lede">Exact match by prompt category.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Category</th><th>Prompts</th><th>Raw</th><th>Baseline</th><th>Guarded</th></tr></thead>
+      <tbody id="cat"></tbody>
+    </table></div>
+  </div>
+  <div>
+    <h2>All metrics</h2>
+    <p class="lede">Real numbers from the step 3 and step 5 runs.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Metric</th><th>Raw</th><th>Baseline</th><th>Guarded</th></tr></thead>
+      <tbody id="all"></tbody>
+    </table></div>
+    <p class="note" id="fbnote"></p>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap"><b class="zero">Replays real cached results, 0 live API calls.</b> Served by FastAPI at <code>/</code>. Live mode is off on the public demo. It runs locally only with <code>LIVE_MODE=1</code>, sends prompt ids only (never free text), and has a global cap of 50 calls per day.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script>
+{
+const K0=['raw','baseline','guarded'],N={raw:'Raw',baseline:'Baseline',guarded:'Guarded'},CV={raw:'--raw',baseline:'--base',guarded:'--guard'};
+const F=['model','storage','camera','battery','year'];
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const getJSON=async u=>{const r=await fetch(u);if(!r.ok)throw new Error(`${u} returned ${r.status}`);return r.json()};
+const fmt=(v,u)=>v==null?'–':(u===' ms'?Math.round(v).toLocaleString('en-US'):v)+u;
+const signed=v=>v==null?'–':(v>=0?'+':'')+v;
+let S=null,K=[],CATS=[],cat=null,cur=null,streak=0,guessed=false;
+
+/* Summary: header figures, metrics table, per-chip table, charts */
+function fillSummary(){
+  const R=S.runs,kf=S.key_figures,m=(r,k)=>R[r]?R[r][k]:null;
+  K=K0.filter(k=>R[k]);
+  $('k1').textContent=kf.prompt_effect_pts==null?'–':signed(kf.prompt_effect_pts)+' pts';
+  $('k1s').textContent=`exact match from the prompt (${fmt(m('raw','exact_match_pct'),'%')} → ${fmt(m('baseline','exact_match_pct'),'%')})`;
+  $('k2').textContent=kf.guard_effect_pts==null?'–':signed(kf.guard_effect_pts)+' pts';
+  $('k2s').textContent=`exact match from the guard (${fmt(m('baseline','exact_match_pct'),'%')} → ${fmt(m('guarded','exact_match_pct'),'%')})`;
+  $('k3').textContent=`${fmt(kf.hallucination_baseline_pct,'%')} → ${fmt(kf.hallucination_guarded_pct,'%')}`;
+  $('k4').textContent=kf.guard_p95_change_pct==null?'–':signed(kf.guard_p95_change_pct)+'%';
+  $('k4').classList.toggle('bad',kf.guard_p95_change_pct>0);
+  $('k4s').textContent=`p95 latency cost of the guard (${fmt(m('baseline','latency_p95_ms'),' ms')} → ${fmt(m('guarded','latency_p95_ms'),' ms')})`;
+
+  const rows=[['Exact match','exact_match_pct','%',1],['Field accuracy','field_accuracy_pct','%',1],['Hallucination rate','hallucination_pct','%',0],['Valid JSON','valid_json_pct','%',1],['Unusable outputs','invalid_outputs','',0],['Correct refusal','correct_refusal_pct','%',1],['p50 latency','latency_p50_ms',' ms',0],['p95 latency','latency_p95_ms',' ms',0]];
+  if(!R.raw)document.querySelectorAll('thead th').forEach(th=>{if(th.textContent==='Raw')th.remove()});
+  $('all').innerHTML=rows.map(([l,k,u,up])=>{
+    const vals=K.map(s=>R[s][k]),nums=vals.filter(v=>v!=null);
+    const best=up?Math.max(...nums):Math.min(...nums),worst=up?Math.min(...nums):Math.max(...nums);
+    return `<tr><td>${esc(l)}</td>${vals.map(v=>`<td class="num ${v!=null&&best!==worst?(v===best?'hi':v===worst?'lo':''):''}">${esc(fmt(v,u))}</td>`).join('')}</tr>`}).join('');
+  $('cat').innerHTML=S.chips.map(c=>`<tr><td>${esc(c.label)}</td><td class="num">${esc(c.prompts)}</td>${K.map(k=>`<td class="num">${esc(fmt(c.exact_match_pct[k],'%'))}</td>`).join('')}</tr>`).join('');
+  const fb=[...new Set(K.map(k=>R[k].fallback_model).filter(Boolean))];
+  $('fbnote').textContent=fb.length?`Fallback model: ${fb.join(', ')}.`:'';
+  draw();
+}
+
+const charts=[];
+function col(n){const d=document.createElement('i');d.style.color=`var(${n})`;document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c}
+function draw(){
+  charts.forEach(c=>c.destroy());charts.length=0;
+  if(!window.Chart||!S)return;
+  const ink=col('--mute'),rule=col('--rule'),cs=K.map(k=>col(CV[k]));
+  // Headroom for the value labels, rounded to a clean axis top (110%, 22%, 5,200 ms in the design).
+  const mk=(id,key,unit)=>{const data=K.map(k=>S.runs[k][key]);const step=unit===' ms'?400:2;
+    const max=key==='exact_match_pct'?110:Math.max(step,Math.ceil(Math.max(...data.map(v=>v||0))*1.18/step)*step);
+    charts.push(new Chart($(id),{type:'bar',
+    data:{labels:K.map(k=>N[k]),datasets:[{data,backgroundColor:cs,borderRadius:4,maxBarThickness:56}]},
+    options:{maintainAspectRatio:false,animation:{duration:500},layout:{padding:{left:8,right:8}},plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fmt(c.raw,unit)}}},
+      scales:{x:{grid:{display:false},ticks:{color:ink,font:{size:13}}},y:{max,beginAtZero:true,grid:{color:rule},border:{display:false},ticks:{color:ink,font:{size:12},maxTicksLimit:5,callback:v=>unit===' ms'?v/1000+'s':v+'%'}}}},
+    plugins:[{id:'v',afterDatasetsDraw(ch){const x=ch.ctx;x.save();x.fillStyle=col('--ink');x.font='600 13px Inter';x.textAlign='center';
+      ch.getDatasetMeta(0).data.forEach((b,i)=>x.fillText(fmt(ch.data.datasets[0].data[i],unit),b.x,b.y-6));x.restore()}}]}))};
+  mk('c1','exact_match_pct','%');mk('c2','hallucination_pct','%');mk('c3','latency_p95_ms',' ms');
+}
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+/* Replay Arena: real saved answers, per-field status from the scorer */
+const GOOD=new Set(['correct','correct_null']);
+const label=id=>(CATS.find(c=>c.id===id)||{}).label||id;
+const wrongRuns=c=>K.filter(k=>c.runs[k]&&!c.runs[k].exact_match);
+function showStreak(){$('streak').textContent=`Streak: ${streak} correct guess${streak===1?'':'es'}`}
+function chips(){$('chips').innerHTML=CATS.map(c=>`<button type="button" data-c="${esc(c.id)}" aria-pressed="${c.id===cat}">${esc(c.label)}</button>`).join('')+'<button type="button" class="rnd" id="rnd">Random</button>'}
+const SW=['pcard','guess','reveal'].map($),still=matchMedia('(prefers-reduced-motion: reduce)');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+/* Fade the old prompt out, swap content, then fade the new one in (CSS .out does the motion) */
+async function pick(){
+  const q=new URLSearchParams();if(cat)q.set('category',cat);if(cur)q.set('exclude',cur.id);
+  SW.forEach(e=>e.classList.add('out'));
+  try{const [n]=await Promise.all([getJSON('/api/sample?'+q),wait(still.matches?0:200)]);cur=n;guessed=false;render()}
+  catch(e){$('pcard').innerHTML=`<div class="err">Could not load a prompt: ${esc(e.message)}</div>`}
+  requestAnimationFrame(()=>SW.forEach(e=>e.classList.remove('out')));
+}
+function bump(cls){const s=$('streak');s.classList.remove('up','reset');void s.offsetWidth;s.classList.add(cls)}
+function cell(st,v){
+  const val=v==null?'null':esc(v);
+  return {correct:['ok',val],correct_null:['nul','null ✓'],hallucinated:['bad',val+'<em class="badge">made up</em>'],
+    missed:['bad','null<em class="badge">missed</em>'],wrong:['bad',val+'<em class="badge">wrong</em>'],
+    invalid:['bad','–<em class="badge">unusable</em>']}[st]||['bad',val];
+}
+function rcol(name,r,isKey){
+  const rows=F.map(f=>{const [cl,t]=isKey?(cur.answer[f]==null?['nul','null']:['',esc(cur.answer[f])]):cell(r.status[f],r.values[f]);return `<div class="fr ${cl}"><span>${f}</span><code>${t}</code></div>`}).join('');
+  const meta=isKey?`<div class="rmeta"><span>from <b>prompts.json</b></span></div>`
+    :`<div class="rmeta">${r.unusable_output!=null?`<span>output <b>${esc(r.unusable_output)}</b></span>`:''}<span>latency_ms <b>${esc(fmt(r.latency_ms,''))}</b></span><span>model_used <b>${esc(r.model_used||'–')}</b></span></div>`;
+  const bad=isKey?0:F.filter(f=>!GOOD.has(r.status[f])).length;
+  return `<div class="rc ${isKey?'key':''}"><h3>${esc(name)}<small>${isKey?(cur.refuse?'expected: refuse':'expected'):bad?bad+' wrong':'all right'}</small></h3>${rows}${meta}</div>`;
+}
+function render(){
+  const c=cur;
+  $('pcard').innerHTML=`<div class="tags"><span>${esc(label(c.chip))}</span><span>·</span><code>${esc(c.id)}</code></div><div class="src">${esc(c.source)}</div><div class="tags">Trap: <span class="trap">${esc(c.trap)}</span></div>`;
+  $('guess').innerHTML=`<p>Which run will get it wrong?</p><div class="gb">${[...K,'none'].map(k=>`<button type="button" data-g="${k}">${k==='none'?'None':N[k]}</button>`).join('')}</div><p class="verdict" id="verdict"></p>`;
+  $('reveal').innerHTML=rcol('Answer key',null,true)+K.map(k=>rcol(N[k],c.runs[k],false)).join('');
+  $('reveal').classList.toggle('hidden-rev',!guessed);
+}
+// Random always draws from all 200 prompts; a chip draws from its category.
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.id==='rnd'?null:cat===b.dataset.c?null:b.dataset.c;chips();pick()};
+$('guess').onclick=e=>{
+  const b=e.target.closest('button[data-g]');if(!b||guessed||!cur)return;guessed=true;
+  const w=wrongRuns(cur),g=b.dataset.g,ok=g==='none'?w.length===0:w.includes(g);
+  const had=streak;streak=ok?streak+1:0;showStreak();if(ok)bump('up');else if(had)bump('reset');
+  $('guess').querySelectorAll('button').forEach(x=>x.disabled=true);b.classList.add('pick',ok?'ok':'no');
+  $('verdict').textContent=(ok?'Correct. ':'Not this time. ')+(w.length?`Wrong: ${w.map(k=>N[k]).join(', ')}.`:'All three runs got it right.')+' Press Random for the next one.';$('verdict').classList.add('show');
+  $('reveal').classList.remove('hidden-rev');
+};
+
+showStreak();
+(async()=>{
+  try{[S,CATS]=await Promise.all([getJSON('/api/summary'),getJSON('/api/categories')]);fillSummary();chips();await pick()}
+  catch(e){$('pcard').innerHTML=`<div class="err">Could not load results: ${esc(e.message)}</div>`}
+})();
+}
+</script>
+</body>
+</html>
