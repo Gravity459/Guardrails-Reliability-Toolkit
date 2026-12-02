@@ -137,7 +137,9 @@ def _next_wait(server_delay: float | None, last_wait: float | None) -> float:
 def build_client() -> genai.Client:
     """Create a Gemini client with SDK auto-retry disabled."""
     return genai.Client(
-        api_key=os.getenv("LLM_API_KEY"),
+        # The read-only dashboard (e.g. the Docker image) runs without a key.
+        # Live calls then fail with an auth error instead of the app not starting.
+        api_key=os.getenv("LLM_API_KEY") or "LLM_API_KEY-not-set",
         http_options=types.HttpOptions(
             retry_options=types.HttpRetryOptions(attempts=1),
         ),

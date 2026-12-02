@@ -1,0 +1,19 @@
+# Secrets and local environments never go into the image.
+.env
+.env.*
+.envrc
+.venv
+venv
+env
+
+# Not needed at run time.
+.git
+.github
+.claude
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+tests
+docs
+scripts
+*.md

@@ -3,6 +3,7 @@ name = "guardrails-reliability-toolkit"
 version = "0.1.0"
 description = "FastAPI toolkit that enforces reliable structured LLM outputs using Guardrails AI, with benchmarking."
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.165.0",

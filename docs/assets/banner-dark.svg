@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Guardrails Reliability Toolkit: does a guard make LLM JSON more reliable?">
+  <defs>
+    <radialGradient id="g" cx="85%" cy="0%" r="110%">
+      <stop offset="0" stop-color="#2a1460"/>
+      <stop offset=".45" stop-color="#121a3d"/>
+      <stop offset="1" stop-color="#0b0f1a"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="1279" height="319" rx="19.5" fill="none" stroke="#1f2640"/>
+  <g font-family="Inter Tight, Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="80" y="128" font-size="58" font-weight="700" fill="#e8ecff" letter-spacing="-1.2">Guardrails Reliability Toolkit</text>
+    <text x="80" y="178" font-size="24" fill="#b8c0e0">Does a guard make LLM JSON more reliable? 200 prompts, 3 runs, measured.</text>
+  </g>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="500">
+    <rect x="80" y="216" width="150" height="40" rx="20" fill="none" stroke="#3a4263"/>
+    <text x="155" y="242" text-anchor="middle" fill="#8b93b5">raw 31.5%</text>
+    <rect x="246" y="216" width="196" height="40" rx="20" fill="none" stroke="#22d3ee"/>
+    <text x="344" y="242" text-anchor="middle" fill="#22d3ee">baseline 95.5%</text>
+    <rect x="458" y="216" width="190" height="40" rx="20" fill="none" stroke="#a3e635"/>
+    <text x="553" y="242" text-anchor="middle" fill="#a3e635">guarded 95.5%</text>
+  </g>
+  <text x="664" y="242" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#8b93b5">exact match, all 5 fields</text>
+</svg>

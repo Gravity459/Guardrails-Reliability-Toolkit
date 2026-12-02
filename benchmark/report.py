@@ -1,12 +1,13 @@
 """Score the runs against the answer key and compare them side by side.
 
-Run: uv run python -m benchmark.report
+Run: uv run python -m benchmark.report [--check]
 Reads results_baseline.json + results_guarded.json (+ results_raw.json if it
 exists), prints the table and writes benchmark/report.md.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -62,11 +63,23 @@ def _effects(scores: dict) -> list[tuple[str, str, str]]:
     return [("Change", "baseline", "guarded")]
 
 
+def overall_table(scores: dict[str, dict], metrics=METRICS) -> list[str]:
+    """Markdown rows: one per metric, a column per run, then the effect columns."""
+    names = [n for n in RUNS if n in scores]  # raw (if present), baseline, guarded
+    effects = _effects(scores)
+    titles = [n.capitalize() for n in names] + [label for label, _, _ in effects]
+    lines = ["| " + " | ".join(["Metric", *titles]) + " |", "|" + " --- |" * (len(titles) + 1)]
+    for key, label, higher in metrics:
+        vals = [scores[n]["overall"][key] for n in names]
+        deltas = [_delta(scores[a]["overall"][key], scores[b]["overall"][key], higher) for _, a, b in effects]
+        lines.append("| " + " | ".join([label, *map(_fmt, vals), *deltas]) + " |")
+    return lines
+
+
 def build_report(scores: dict[str, dict], metas: dict[str, dict]) -> str:
     names = [n for n in RUNS if n in scores]  # raw (if present), baseline, guarded
     effects = _effects(scores)
     titles = [n.capitalize() for n in names] + [label for label, _, _ in effects]
-    header = ["| " + " | ".join(["Metric", *titles]) + " |", "|" + " --- |" * (len(titles) + 1)]
 
     lines = ["# Benchmark report", ""]
     for name in names:
@@ -87,11 +100,7 @@ def build_report(scores: dict[str, dict], metas: dict[str, dict]) -> str:
     if "raw" in scores:
         lines.append("- Prompt effect = baseline - raw (rules prompt); guard effect = guarded - baseline (Guardrails).")
 
-    lines += ["", "## Overall", "", *header]
-    for key, label, higher in METRICS:
-        vals = [scores[n]["overall"][key] for n in names]
-        deltas = [_delta(scores[a]["overall"][key], scores[b]["overall"][key], higher) for _, a, b in effects]
-        lines.append("| " + " | ".join([label, *map(_fmt, vals), *deltas]) + " |")
+    lines += ["", "## Overall", "", *overall_table(scores)]
 
     lines += ["", "## Field outcomes", "", "| " + " | ".join(["Outcome", *[n.capitalize() for n in names]]) + " |",
               "|" + " --- |" * (len(names) + 1)]
@@ -110,7 +119,8 @@ def build_report(scores: dict[str, dict], metas: dict[str, dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def main() -> str:
+def load_scores() -> tuple[dict[str, dict], dict[str, dict]]:
+    """Score every saved results file. Exits if a required one is missing."""
     prompts = load_prompts()
     scores, metas = {}, {}
     for name, path in RUNS.items():
@@ -122,7 +132,21 @@ def main() -> str:
             payload = json.load(f)
         metas[name] = payload.get("meta", {})
         scores[name] = score_run(payload["results"], prompts)
-    report = build_report(scores, metas)
+    return scores, metas
+
+
+def main(argv: list[str] | None = None) -> str:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="exit 1 if report.md is out of date; write nothing")
+    args = parser.parse_args(argv if argv is not None else [])
+
+    report = build_report(*load_scores())
+    if args.check:
+        current = REPORT_PATH.read_text(encoding="utf-8") if REPORT_PATH.exists() else ""
+        if current != report:
+            sys.exit(f"{REPORT_PATH.name} is out of date. Run: uv run python -m benchmark.report")
+        print(f"{REPORT_PATH.name} is up to date.")
+        return report
     REPORT_PATH.write_text(report, encoding="utf-8")
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -132,4 +156,4 @@ def main() -> str:
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])
